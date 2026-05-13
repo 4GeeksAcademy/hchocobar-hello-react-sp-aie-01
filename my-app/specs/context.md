@@ -1,0 +1,2 @@
+- Proyecto: Aplicación básica
+- Objetivo: Aprender Typescript, React y Next.js
